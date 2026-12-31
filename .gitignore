@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+data/translations.csv
+data/checkpoint.txt
+.env
