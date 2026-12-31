@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hausa to English Translation</title>
+    <style>
+        /* General layout */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            color: #333;
+        }
+
+        /* Main container */
+        .container {
+            max-width: 600px;
+            width: 90%;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* Headings */
+        h1, h2 {
+            text-align: center;
+            color: #0056b3;
+        }
+
+        /* Labels and text areas */
+        label {
+            font-weight: bold;
+            margin-bottom: 6px;
+            display: inline-block;
+            color: #333;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+        }
+
+        /* Button styles */
+        .button-container {
+            display: flex;
+            gap: 10px;
+            justify-content: space-between;
+        }
+
+        button {
+            flex: 1;
+            padding: 10px;
+            font-size: 16px;
+            color: #fff;
+            background-color: #0056b3;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #003d80;
+        }
+
+        button:active {
+            background-color: #00274f;
+        }
+
+        button.quit {
+            background-color: #c0392b;
+        }
+
+        button.quit:hover {
+            background-color: #8e251d;
+        }
+
+        button.delete {
+            background-color: #e67e22;
+        }
+
+        button.delete:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hausa to English Translation</h1>
+        <h2>Sentence {{ checkpoint }} of {{ total }}</h2>
+        
+        <form method="POST">
+            <label for="hausa_sentence">Hausa Sentence:</label>
+            <textarea id="hausa_sentence" name="hausa_sentence" rows="4">{{ hausa_sentence }}</textarea>
+
+            <label for="english_translation">English Translation:</label>
+            <textarea id="english_translation" name="english_translation" rows="4" placeholder="Enter translation here..."></textarea>
+
+            <div class="button-container">
+                <button type="submit" name="action" value="translate">Translate</button>
+                <button type="submit" name="action" value="delete" class="delete">Delete</button>
+                <button type="submit" name="action" value="quit" class="quit">Quit</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
